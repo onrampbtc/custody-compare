@@ -51,7 +51,7 @@ function generateFaqs(provider: Provider) {
       question: `Is ${provider.name} a qualified custodian?`,
       answer: provider.regulatory.qualifiedCustodian
         ? `Yes, ${provider.name} is a qualified custodian regulated in ${provider.regulatory.jurisdiction} with licenses including ${provider.regulatory.licenses.join(', ')}.`
-        : `${provider.name} is not classified as a qualified custodian. It operates under ${provider.regulatory.jurisdiction} jurisdiction with ${provider.regulatory.licenses.join(', ')}.`,
+        : `${provider.name} is not classified as a qualified custodian. It operates under ${provider.regulatory.jurisdiction} jurisdiction${provider.regulatory.licenses.length ? ` with ${provider.regulatory.licenses.join(', ')}` : ''}. ${provider.regulatory.details}`,
     },
     {
       question: `What insurance does ${provider.name} provide?`,

@@ -84,7 +84,7 @@ We evaluate every custodian across eight weighted criteria:
     slug: 'multi-institution-custody-explained',
     title: 'Multi-Institution Custody Explained',
     description: 'How several independent institutions protect one vault, so no single institution can lose, move, or use your bitcoin.',
-    content: `Multi-institution custody protects your bitcoin with several independent institutions instead of one. It takes more than one of them to move the bitcoin, so no single institution can lose it, move it, or use it. It emerged as a direct response to catastrophic single-custodian failures.
+    content: `Multi-institution custody (MIC) is a bitcoin custody model in which three independent institutions protect each client's bitcoin in its own segregated vault, and it takes two of the three to move it. No one of them can lose it, move it, or use it, the client never holds a key, and nothing moves without the client's permission. It emerged as a direct response to catastrophic single-custodian failures.
 
 ## The Problem with Single Custodians
 
@@ -94,11 +94,9 @@ When all your Bitcoin sits with one custodian, you face concentrated risk. If th
 
 Multi-institution custody works like a bank vault that needs two keyholders to open: it takes two of the three institutions to move your bitcoin.
 
-Technically, it's a 2-of-3 multisig quorum. Each institution generates and secures its private key offline, through an institutional-grade key generation ceremony, never on a consumer device. You never hold a key, a seed phrase, or a hardware wallet.
+Each of the three institutions secures its key offline, never on a consumer device, in a 2-of-3 multisig. If one institution fails or is compromised, the other two can still move the bitcoin, with the client's permission. There are no hardware wallets, seed phrases, backups, or PINs to manage. The vault is titled to the client and can be verified on-chain at any time. This removes the single point of failure, whether a single device or a single custodian.
 
-Your bitcoin isn't split among the institutions. It sits in one segregated vault on the bitcoin network, and you can verify it on-chain at any time. Nothing moves without your permission, and it takes two of the three institutions to move it.
-
-**Multi-institution vs collaborative custody.** In collaborative custody (Unchained, Casa), you hold most of the keys yourself and a company holds a backup. In multi-institution custody, independent institutions protect the vault and you hold none, so there's nothing to lose, back up, or pass on. Both models remove the single point of failure. The difference is who holds the keys.
+**Multi-institution vs collaborative custody.** In collaborative custody (Unchained, Casa), the client holds most of the keys and a company holds a backup. In multi-institution custody, independent institutions protect the vault and the client holds none. Both remove the single point of failure. The difference is who holds the keys.
 
 ## Key Benefits
 
@@ -318,7 +316,7 @@ Several Bitcoin custodians have achieved qualified custodian status: Fidelity Di
 
 ## Multi-Institution and Qualified Custodian Status
 
-Onramp is a custody solution, not a custodian. One of the three institutions protecting each individual and IRA vault is BitGo Bank & Trust, a federally chartered trust bank and qualified custodian. Business vaults are protected by Onramp, Tetra Trust, and CoinCover.`,
+Onramp is a custody solution, not a custodian. One of the three institutions protecting each individual and IRA vault is BitGo Bank & Trust, a federally chartered trust bank and qualified custodian. Business and trust vaults are protected by Onramp, Tetra Trust, and CoinCover.`,
     relatedTypes: ['qualified-custodian', 'multi-institution'],
   },
   {

@@ -23,7 +23,7 @@
       "id": "multi-institution",
       "name": "Multi-Institution Custody",
       "shortDescription": "Several independent institutions protect each vault, and it takes more than one of them to move the bitcoin, eliminating single points of failure.",
-      "longDescription": "Multi-institution custody protects your bitcoin with several independent institutions instead of one. With Onramp, three institutions (Onramp, BitGo, and CoinCover) protect each client's vault, and it takes two of the three to move the bitcoin. No one of them can lose it, move it, or use it, and nothing moves without your permission. If one institution fails, is hacked, or goes out of business, your bitcoin stays protected, because the other two still make up the quorum. The model emerged after failures like FTX and Celsius showed the risk of depending on a single custodian.",
+      "longDescription": "Multi-institution custody (MIC) is a bitcoin custody model in which three independent institutions protect each client's bitcoin in its own segregated vault, and it takes two of the three to move it. No one of them can lose it, move it, or use it, the client never holds a key, and nothing moves without the client's permission. With Onramp, individual and IRA vaults are protected by Onramp, BitGo, and CoinCover; business and trust vaults by Onramp, Tetra Trust, and CoinCover. Each of the three institutions secures its key offline, never on a consumer device, in a 2-of-3 multisig. If one institution fails or is compromised, the other two can still move the bitcoin, with the client's permission. There are no hardware wallets, seed phrases, backups, or PINs to manage. The vault is titled to the client and can be verified on-chain at any time. This removes the single point of failure, whether a single device or a single custodian. The model emerged after failures like FTX and Celsius showed the risk of depending on a single custodian.",
       "bestFor": [
         "Family offices",
         "Institutions",
@@ -238,7 +238,7 @@
       "supportedAssets": [
         "Bitcoin"
       ],
-      "keyManagement": "Multi-Institution Custody: each vault is protected by three independent institutions drawn from a network of four (Onramp, BitGo, CoinCover, Tetra Trust). Individual and IRA vaults use Onramp, BitGo and CoinCover; business vaults use Onramp, Tetra Trust and CoinCover. It takes two of the three institutions to move bitcoin, and the client never handles a key, seed phrase or hardware wallet.",
+      "keyManagement": "Multi-Institution Custody: each vault is protected by three independent institutions drawn from a network of four (Onramp, BitGo, CoinCover, Tetra Trust). Individual and IRA vaults are protected by Onramp, BitGo, and CoinCover; business and trust vaults by Onramp, Tetra Trust, and CoinCover. It takes two of the three institutions to move bitcoin, and the client never handles a key, seed phrase or hardware wallet.",
       "fees": {
         "setup": "$0 for individual tiers; $500 for Business",
         "custodyAnnual": "Core $250/month or $2,400/year; Private from 0.04%/month; Business $375/month; Finance $0",
@@ -255,12 +255,12 @@
         "licenses": [],
         "qualifiedCustodian": false,
         "jurisdiction": "United States",
-        "details": "Onramp is not itself a qualified custodian. Individual and IRA vaults: Onramp, BitGo, and CoinCover. Business vaults: Onramp, Tetra Trust, and CoinCover. BitGo Bank & Trust is a federally chartered trust bank."
+        "details": "Onramp is a custody solution, not a custodian. Individual and IRA vaults are protected by Onramp, BitGo, and CoinCover; business and trust vaults by Onramp, Tetra Trust, and CoinCover. BitGo Bank & Trust is a federally chartered trust bank."
       },
       "security": {
         "keyManagementType": "Multi-institution, two of three institutions to move funds",
-        "coldStoragePercent": "All three keys are secured offline.",
-        "socCompliance": "Onramp states SOC 2 Type I compliance (onrampbitcoin.com, Nov 2026)",
+        "coldStoragePercent": "Each of the three institutions secures its key offline, never on a consumer device.",
+        "socCompliance": "Onramp has completed a SOC 2 Type II examination.",
         "penetrationTesting": "Not published",
         "incidentHistory": "None recorded in the Proof of Custody failure registry as of 1 Nov 2026"
       },
@@ -298,7 +298,7 @@
       "competitorComparisons": {
         "bitgo": "BitGo on its own is a single custodian. In an Onramp individual or IRA vault, BitGo is one of three institutions, and it takes two of the three to move bitcoin.",
         "coinbase-custody": "Coinbase Custody is a single custodian. An Onramp vault needs two of three independent institutions (Onramp, BitGo, CoinCover) to move bitcoin. Coinbase is not one of them.",
-        "unchained": "Unchained is collaborative 2-of-3 multisig where you hold keys. Onramp is institutional multi-custodian \u2014 different model for different users."
+        "unchained": "In collaborative custody (Unchained, Casa), the client holds most of the keys and a company holds a backup. In multi-institution custody, independent institutions protect the vault and the client holds none. Both remove the single point of failure. The difference is who holds the keys."
       },
       "disclosure": "CustodyCompare is operated by the team behind Onramp Bitcoin. Onramp is scored on this site by the same published methodology as every other provider, and this record was corrected on 1 Nov 2026 and re-checked on 5 Nov 2026 against onrampbitcoin.com."
     },

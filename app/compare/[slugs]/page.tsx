@@ -325,8 +325,7 @@ export default async function ComparisonPage({
                 </h3>
               </div>
               <p className="mt-2 leading-relaxed text-text-body">
-                {providerA.name} holds{' '}
-                {providerA.regulatory.licenses.join(', ')} and is
+                {providerA.name}{providerA.regulatory.licenses.length ? ` holds ${providerA.regulatory.licenses.join(', ')} and` : ''} is
                 {providerA.regulatory.qualifiedCustodian
                   ? ' a qualified custodian'
                   : ' not a qualified custodian'}{' '}
@@ -334,8 +333,7 @@ export default async function ComparisonPage({
                 {providerA.regulatory.details}
               </p>
               <p className="mt-2 leading-relaxed text-text-body">
-                {providerB.name} holds{' '}
-                {providerB.regulatory.licenses.join(', ')} and is
+                {providerB.name}{providerB.regulatory.licenses.length ? ` holds ${providerB.regulatory.licenses.join(', ')} and` : ''} is
                 {providerB.regulatory.qualifiedCustodian
                   ? ' a qualified custodian'
                   : ' not a qualified custodian'}{' '}
