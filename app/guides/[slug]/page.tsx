@@ -92,7 +92,7 @@ When all your Bitcoin sits with one custodian, you face concentrated risk. If th
 
 ## How Multi-Institution Custody Works
 
-Multi-institution custody works like a bank vault that needs two keyholders to open: it takes two of the three institutions to move your bitcoin.
+In multi-institution custody, it takes two of the three institutions to move your bitcoin.
 
 Each of the three institutions secures its key offline, never on a consumer device, in a 2-of-3 multisig. If one institution fails or is compromised, the other two can still move the bitcoin, with the client's permission. There are no hardware wallets, seed phrases, backups, or PINs to manage. The vault is titled to the client and can be verified on-chain at any time. This removes the single point of failure, whether a single device or a single custodian.
 
